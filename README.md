@@ -12,12 +12,12 @@
 
 ### Selected Works
 
-| Project | Domain | Engineering Highlights | Stack |
+| Project | Domain | Highlights | Stack |
 | :--- | :--- | :--- | :--- |
+| [**CodeAtlas**](https://github.com/Mercury-hhn/CodeAtlas) | 代码库动态架构图谱与工程体检工作台 *(Open Source)* | 本地优先全栈代码架构地图：Tree-sitter 多语言 AST 解析、L1/L2/L3 分层下钻、改动影响面沙盘、数据与状态机血缘、Git 演进对比、X-Ray 审计、源码面试自测与 **MCP Server** | `React 19` `FastAPI` `Tree-sitter` `NetworkX` `SQLite` `MCP` |
 | [**MedAegis**](https://github.com/Mercury-hhn/MedAegis) | 医疗 AI 治理与高并发预约引擎 *(V3.0 Showcase)* | 双向医疗合规护栏、Hybrid RAG（BM25 + 向量 RRF）、无锁熔断器、60 题 Local/Live Eval **100% 通过**；Redis Lua 原子预扣 + MySQL 乐观锁 + Outbox（**160 并发 404.88 QPS / 0 超卖**） | `Spring Boot` `Dubbo 3` `Redis Lua` `MySQL 8` `Prometheus` |
 | [**KnowHelm**](https://github.com/Mercury-hhn/KnowHelm) | AI 原生在线学习平台 *(Showcase)* | 基于 `pgvector` 的可溯源课程 RAG（Grounded RAG + 重排 + 证据锚点）、课程知识图谱、SSE 流式编排与 HITL 记忆确认，覆盖学生/教师/管理员三端协同 | `Vue 3` `Spring Boot 3` `pgvector` `Redis` `Playwright` |
 | [**SylvanCrown**](https://github.com/Mercury-hhn/SylvanCrown) | HD-2D 动作肉鸽实机原型 *(Showcase)* | 3D 台地地形 + 原创像素贴片 HD-2D 渲染、四季动态气候、野生精灵控血捕捉与连携、双 Boss 三部位破坏掉落机制（v27 实机构建 + 23 章 GDD V3.7） | `Unity` `HD-2D` `Godot 4` `Game Design` |
-| **CodeAtlas** *(WIP · V0.1)* | 代码库动态架构图谱工作台 | Tree-sitter 多语言 AST 静态解析 + NetworkX 依赖建图 + L1/L2/L3 分层下钻 + 改动影响面沙盘（Blast Radius）+ 只读 AI 虚拟行内注释 | `React 19` `FastAPI` `Tree-sitter` `NetworkX` `SQLite` |
 
 ---
 
