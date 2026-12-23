@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=2" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=2" />
-  <img alt="Mercury — AI Application & Full-Stack Engineer" src="./assets/banner-light.svg?v=2" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark-animated.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light-animated.svg" />
+  <img alt="Mercury — AI Application & Full-Stack Engineer" src="./assets/banner-light-animated.svg" width="100%" />
 </picture>
 
 <br/>
