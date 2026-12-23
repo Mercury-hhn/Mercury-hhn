@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" fill="none">
+  <defs>
+    <pattern id="dot-grid" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#CBD5E1" opacity="0.7"/>
+    </pattern>
+    <linearGradient id="accent-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="60%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="card-fade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect x="0.5" y="0.5" width="1199" height="259" rx="16" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <rect x="1" y="1" width="1198" height="258" rx="15" fill="url(#dot-grid)"/>
+
+  <!-- Subtle Right Architectural Graph Motif -->
+  <g opacity="0.95">
+    <path d="M 790 84 C 845 84, 845 130, 896 130" stroke="#94A3B8" stroke-width="1.5"/>
+    <path d="M 790 176 C 845 176, 845 130, 896 130" stroke="#94A3B8" stroke-width="1.5"/>
+    <path d="M 992 130 C 1036 130, 1036 78, 1074 78" stroke="#1D4ED8" stroke-width="1.8"/>
+    <path d="M 992 130 L 1074 130" stroke="#1D4ED8" stroke-width="1.8"/>
+    <path d="M 992 130 C 1036 130, 1036 182, 1074 182" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+    <!-- Left Mini Nodes -->
+    <rect x="706" y="64" width="84" height="40" rx="8" fill="url(#card-fade)" stroke="#CBD5E1"/>
+    <circle cx="722" cy="84" r="3.5" fill="#0EA5E9"/>
+    <text x="733" y="88" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" fill="#334155" font-weight="600">RAG</text>
+
+    <rect x="706" y="156" width="84" height="40" rx="8" fill="url(#card-fade)" stroke="#CBD5E1"/>
+    <circle cx="722" cy="176" r="3.5" fill="#059669"/>
+    <text x="733" y="180" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" fill="#334155" font-weight="600">Dubbo</text>
+
+    <!-- Center Focus Node -->
+    <rect x="896" y="102" width="96" height="56" rx="10" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.8"/>
+    <circle cx="912" cy="122" r="3.5" fill="#1D4ED8"/>
+    <text x="922" y="126" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" fill="#0F172A" font-weight="700">Agent</text>
+    <text x="910" y="144" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" fill="#64748B">orchestrator</text>
+
+    <!-- Right Output Nodes -->
+    <rect x="1074" y="60" width="84" height="36" rx="8" fill="#EFF6FF" stroke="#BFDBFE"/>
+    <text x="1088" y="82" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" fill="#1D4ED8" font-weight="600">Guardrail</text>
+
+    <rect x="1074" y="112" width="84" height="36" rx="8" fill="#ECFDF5" stroke="#A7F3D0"/>
+    <text x="1092" y="134" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" fill="#047857" font-weight="600">Eval 100%</text>
+
+    <rect x="1074" y="164" width="84" height="36" rx="8" fill="url(#card-fade)" stroke="#CBD5E1"/>
+    <text x="1090" y="186" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" fill="#475569" font-weight="600">3D Lab</text>
+  </g>
+
+  <!-- Left Typography Block -->
+  <g transform="translate(56, 54)">
+    <!-- Status Pill -->
+    <rect x="0" y="0" width="236" height="26" rx="13" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <circle cx="15" cy="13" r="4" fill="#10B981"/>
+    <text x="27" y="17" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5" fill="#475569">mercury-hhn · building with AI</text>
+
+    <!-- Display Name -->
+    <text x="0" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="48" font-weight="800" letter-spacing="-1.5" fill="#0F172A">Mercury</text>
+
+    <!-- Accent Hairline -->
+    <rect x="2" y="100" width="380" height="2.5" rx="1.25" fill="url(#accent-line)"/>
+
+    <!-- Subtitle -->
+    <text x="0" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="16" font-weight="500" fill="#334155">AI Application &amp; Full-Stack Engineer · Vibe Coding Practitioner</text>
+    <text x="0" y="156" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5" fill="#64748B">Distributed Java Backends  ·  Grounded RAG &amp; Guardrails  ·  Interactive Workbenches</text>
+  </g>
+</svg>
