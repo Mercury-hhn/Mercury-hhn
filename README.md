@@ -14,10 +14,10 @@
 
 | Project | Domain | Highlights | Stack |
 | :--- | :--- | :--- | :--- |
-| [**CodeAtlas**](https://github.com/Mercury-hhn/CodeAtlas) | 代码库动态架构图谱与工程体检工作台 *(Open Source)* | 本地优先全栈代码架构地图：Tree-sitter 多语言 AST 解析、L1/L2/L3 分层下钻、改动影响面沙盘、数据与状态机血缘、Git 演进对比、X-Ray 审计、源码面试自测与 **MCP Server** | `React 19` `FastAPI` `Tree-sitter` `NetworkX` `SQLite` `MCP` |
-| [**MedAegis**](https://github.com/Mercury-hhn/MedAegis) | 医疗 AI 治理与高并发预约引擎 *(V3.0 Showcase)* | 双向医疗合规护栏、Hybrid RAG（BM25 + 向量 RRF）、无锁熔断器、60 题 Local/Live Eval **100% 通过**；Redis Lua 原子预扣 + MySQL 乐观锁 + Outbox（**160 并发 404.88 QPS / 0 超卖**） | `Spring Boot` `Dubbo 3` `Redis Lua` `MySQL 8` `Prometheus` |
-| [**KnowHelm**](https://github.com/Mercury-hhn/KnowHelm) | AI 原生在线学习平台 *(Showcase)* | 基于 `pgvector` 的可溯源课程 RAG（Grounded RAG + 重排 + 证据锚点）、课程知识图谱、SSE 流式编排与 HITL 记忆确认，覆盖学生/教师/管理员三端协同 | `Vue 3` `Spring Boot 3` `pgvector` `Redis` `Playwright` |
-| [**SylvanCrown**](https://github.com/Mercury-hhn/SylvanCrown) | HD-2D 动作肉鸽实机原型 *(Showcase)* | 3D 台地地形 + 原创像素贴片 HD-2D 渲染、四季动态气候、野生精灵控血捕捉与连携、双 Boss 三部位破坏掉落机制（v27 实机构建 + 23 章 GDD V3.7） | `Unity` `HD-2D` `Godot 4` `Game Design` |
+| [**CodeAtlas**](https://github.com/Mercury-hhn/CodeAtlas) | 代码库动态架构图谱与工程体检工作台 *(Open Source · V1.0)* | 本地优先全栈代码架构地图：Tree-sitter 多语言 AST 解析、L1/L2/L3 分层下钻、改动影响面沙盘、数据与状态机血缘、Git 演进对比、X-Ray 审计、源码面试自测与 **MCP Server** | `React 19` `FastAPI` `Tree-sitter` `NetworkX` `SQLite` `MCP` |
+| [**MedAegis**](https://github.com/Mercury-hhn/MedAegis) | 医疗 AI 治理与高并发预约引擎 *(Open Source · V3.0)* | 双向医疗合规护栏、Hybrid RAG（BM25 + 向量 RRF）、无锁熔断器、60 题 Local/Live Eval **100% 通过**；Redis Lua 原子预扣 + MySQL 乐观锁 + Outbox（**160 并发 404.88 QPS / 0 超卖**） | `Spring Boot` `Dubbo 3` `Redis Lua` `MySQL 8` `Prometheus` |
+| [**KnowHelm**](https://github.com/Mercury-hhn/KnowHelm) | AI 原生在线学习平台 *(Architecture & Demo Showcase)* | 基于 `pgvector` 的可溯源课程 RAG（Grounded RAG + 重排 + 证据锚点）、课程知识图谱、SSE 流式编排与 HITL 记忆确认，覆盖学生/教师/管理员三端协同 | `Vue 3` `Spring Boot 3` `pgvector` `Redis` `Playwright` |
+| [**SylvanCrown**](https://github.com/Mercury-hhn/SylvanCrown) | HD-2D 动作肉鸽实机原型 *(Architecture & Demo Showcase)* | 3D 台地地形 + 原创像素贴片 HD-2D 渲染、四季动态气候、野生精灵控血捕捉与连携、双 Boss 三部位破坏掉落机制（v27 实机构建 + 23 章 GDD V3.7） | `Unity` `HD-2D` `Godot 4` `Game Design` |
 
 ---
 
@@ -48,9 +48,10 @@
 
 **AI Engineering & Observability**
 
-![RAG](https://img.shields.io/badge/Hybrid_RAG_&_Rerank-18181B?style=flat-square)
-![Guardrails](https://img.shields.io/badge/Guardrails_&_Eval-18181B?style=flat-square)
-![Tree-sitter](https://img.shields.io/badge/Tree--sitter_AST-18181B?style=flat-square)
+![MCP Server](https://img.shields.io/badge/MCP_Server-18181B?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![Hybrid RAG & Rerank](https://img.shields.io/badge/Hybrid_RAG_%26_Rerank-18181B?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzhCREY4IiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMSIgY3k9IjExIiByPSI3Ii8%2BPHBhdGggZD0ibTIxIDIxLTQuMy00LjMiLz48cGF0aCBkPSJNMTEgOHY2Ii8%2BPHBhdGggZD0iTTggMTFoNiIvPjwvc3ZnPg%3D%3D)
+![Guardrails & Eval](https://img.shields.io/badge/Guardrails_%26_Eval-18181B?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzREMzk5IiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgMjJzOC00IDgtMTBWNWwtOC0zLTggM3Y3YzAgNiA4IDEwIDggMTB6Ii8%2BPHBhdGggZD0ibTkgMTIgMiAyIDQtNCIvPjwvc3ZnPg%3D%3D)
+![Tree-sitter AST](https://img.shields.io/badge/Tree--sitter_AST-18181B?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNjBBNUZBIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSI2IiBjeT0iNiIgcj0iMyIvPjxjaXJjbGUgY3g9IjE4IiBjeT0iNiIgcj0iMyIvPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTgiIHI9IjMiLz48cGF0aCBkPSJNOC41IDggMTEgMTUuMiIvPjxwYXRoIGQ9Ik0xNS41IDggMTMgMTUuMiIvPjwvc3ZnPg%3D%3D)
 ![Prometheus](https://img.shields.io/badge/Prometheus-18181B?style=flat-square&logo=prometheus&logoColor=E6522C)
 ![Grafana](https://img.shields.io/badge/Grafana-18181B?style=flat-square&logo=grafana&logoColor=F46800)
 ![Docker](https://img.shields.io/badge/Docker-18181B?style=flat-square&logo=docker&logoColor=2496ED)
