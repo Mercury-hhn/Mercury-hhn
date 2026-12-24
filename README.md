@@ -16,8 +16,8 @@
 | :--- | :--- | :--- | :--- |
 | [**CodeAtlas**](https://github.com/Mercury-hhn/CodeAtlas) | 代码库动态架构图谱与工程体检工作台 *(Open Source · V1.0)* | 本地优先全栈代码架构地图：Tree-sitter 多语言 AST 解析、L1/L2/L3 分层下钻、改动影响面沙盘、数据与状态机血缘、Git 演进对比、X-Ray 审计、源码面试自测与 **MCP Server** | `React 19` `FastAPI` `Tree-sitter` `NetworkX` `SQLite` `MCP` |
 | [**MedAegis**](https://github.com/Mercury-hhn/MedAegis) | 医疗 AI 治理与高并发预约引擎 *(Open Source · V3.0)* | 双向医疗合规护栏、Hybrid RAG（BM25 + 向量 RRF）、无锁熔断器、60 题 Local/Live Eval **100% 通过**；Redis Lua 原子预扣 + MySQL 乐观锁 + Outbox（**160 并发 404.88 QPS / 0 超卖**） | `Spring Boot` `Dubbo 3` `Redis Lua` `MySQL 8` `Prometheus` |
-| [**KnowHelm**](https://github.com/Mercury-hhn/KnowHelm) | AI 原生在线学习平台 *(Architecture & Demo Showcase)* | 基于 `pgvector` 的可溯源课程 RAG（Grounded RAG + 重排 + 证据锚点）、课程知识图谱、SSE 流式编排与 HITL 记忆确认，覆盖学生/教师/管理员三端协同 | `Vue 3` `Spring Boot 3` `pgvector` `Redis` `Playwright` |
-| [**SylvanCrown**](https://github.com/Mercury-hhn/SylvanCrown) | HD-2D 动作肉鸽实机原型 *(Architecture & Demo Showcase)* | 3D 台地地形 + 原创像素贴片 HD-2D 渲染、四季动态气候、野生精灵控血捕捉与连携、双 Boss 三部位破坏掉落机制（v27 实机构建 + 23 章 GDD V3.7） | `Unity` `HD-2D` `Godot 4` `Game Design` |
+| [**KnowHelm**](https://github.com/Mercury-hhn/KnowHelm) | AI 原生在线学习平台 *(Open Source)* | 基于 `pgvector` 的可溯源课程 RAG（Grounded RAG + 重排 + 证据锚点）、课程知识图谱、SSE 流式编排与 HITL 记忆确认，覆盖学生/教师/管理员三端协同 | `Vue 3` `Spring Boot 3` `pgvector` `Redis` `Playwright` |
+| [**SylvanCrown**](https://github.com/Mercury-hhn/SylvanCrown) | HD-2D 动作肉鸽实机原型 *(Architecture & Demo Showcase)* | 3D 台地地形 + 原创像素贴片 HD-2D 渲染、四季动态气候、野生精灵控血捕捉与连携、双阶段 Boss 三部位破坏掉落机制（Unity 6 URP + 双语架构文档 + 23 章 GDD V3.7） | `Unity 6 URP` `C#` `HD-2D` `Game Design` |
 
 ---
 
@@ -62,6 +62,6 @@
 ![React](https://img.shields.io/badge/React_19-18181B?style=flat-square&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript&logoColor=3178C6)
 ![Vite](https://img.shields.io/badge/Vite-18181B?style=flat-square&logo=vite&logoColor=646CFF)
-![Playwright](https://img.shields.io/badge/Playwright-18181B?style=flat-square&logo=playwright&logoColor=2EAD33)
-![Godot 4](https://img.shields.io/badge/Godot_4-18181B?style=flat-square&logo=godotengine&logoColor=478CBF)
-![Unity](https://img.shields.io/badge/Unity-18181B?style=flat-square&logo=unity&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-18181B?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMkVBRDMzIiBzdHJva2Utd2lkdGg9IjIuMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMiA1YzIuNS0xLjUgNS41LTEuNSA4IDB2NmE0IDQgMCAwIDEtOCAwVjV6Ii8%2BPHBhdGggZD0iTTE0IDdjMi41LTEuNSA1LjUtMS41IDggMHY2YTQgNCAwIDAgMS04IDBWN3oiLz48Y2lyY2xlIGN4PSI0LjgiIGN5PSI4LjIiIHI9IjAuNiIgZmlsbD0iIzJFQUQzMyIvPjxjaXJjbGUgY3g9IjcuMiIgY3k9IjguMiIgcj0iMC42IiBmaWxsPSIjMkVBRDMzIi8%2BPGNpcmNsZSBjeD0iMTYuOCIgY3k9IjEwLjIiIHI9IjAuNiIgZmlsbD0iIzJFQUQzMyIvPjxjaXJjbGUgY3g9IjE5LjIiIGN5PSIxMC4yIiByPSIwLjYiIGZpbGw9IiMyRUFEMzMiLz48L3N2Zz4%3D)
+![C#](https://img.shields.io/badge/C%23-18181B?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQTc4QkZBIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgN2E1IDUgMCAxIDAgMCAxMCIvPjxwYXRoIGQ9Ik0xNiA5djYiLz48cGF0aCBkPSJNMTkuNSA5djYiLz48cGF0aCBkPSJNMTQuNSAxMC43aDYuNSIvPjxwYXRoIGQ9Ik0xNC41IDEzLjNoNi41Ii8%2BPC9zdmc%2B)
+![Unity 6](https://img.shields.io/badge/Unity_6-18181B?style=flat-square&logo=unity&logoColor=white)
